@@ -1,0 +1,6 @@
+{
+  "name": "Quezia Machado - Estética & Cosmetologia",
+  "description": "Landing page premium mobile-first e quiz personalizado para agendamento de consultas com Quezia Machado em Campo Grande - RJ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

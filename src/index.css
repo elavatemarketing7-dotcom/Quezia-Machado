@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-signature: 'Great Vibes', 'Alex Brush', cursive;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FDFBF7;
+    color: #1A1A1A;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-signature {
+    font-family: var(--font-signature);
+  }
+}
+
+/* Custom gold champagne & clean minimalism styling */
+.gold-gradient {
+  background: linear-gradient(135deg, #C5A059 0%, #E2C08D 50%, #B38E46 100%);
+}
+
+.btn-shimmer {
+  background: linear-gradient(90deg, #C5A059 0%, #E2C08D 50%, #C5A059 100%);
+  background-size: 200% auto;
+  transition: all 0.3s ease;
+}
+.btn-shimmer:hover {
+  background-position: right center;
+  box-shadow: 0 10px 25px -5px rgba(197, 160, 89, 0.4);
+}
+
+.gold-text {
+  background: linear-gradient(135deg, #B38E46 0%, #C5A059 50%, #8E6D29 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border {
+  border-color: rgba(197, 160, 89, 0.3);
+}
+
+.gold-glow {
+  box-shadow: 0 10px 30px -5px rgba(197, 160, 89, 0.22);
+}
+
+.gold-glow-subtle {
+  box-shadow: 0 4px 20px -2px rgba(197, 160, 89, 0.12);
+}
+
+.green-glow {
+  box-shadow: 0 8px 25px -5px rgba(37, 211, 102, 0.3);
+}
+
+/* Clean Minimalism Glassmorphism */
+.glass {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-card {
+  background: #FFFFFF;
+  border: 1px solid #EAE5DD;
+  box-shadow: 0 4px 20px -2px rgba(26, 26, 26, 0.04);
+}
+
+.glass-card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glass-card-hover:hover {
+  background: #FFFFFF;
+  border-color: rgba(197, 160, 89, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -5px rgba(197, 160, 89, 0.15);
+}
+
+/* Slow marquee animation */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: inline-flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Pulse glow for primary CTA */
+@keyframes pulse-gold {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(37, 211, 102, 0);
+  }
+}
+
+.pulse-cta {
+  animation: pulse-gold 2.5s infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F1ED;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9D2C7;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
